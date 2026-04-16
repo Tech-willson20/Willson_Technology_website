@@ -1,0 +1,5 @@
+services:
+  - type: static
+    name: willson-technology-website
+    staticPublishPath: ./
+    buildCommand: ""

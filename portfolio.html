@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Willson Technology Portfolio - Explore our latest projects and successful case studies.">
+    <meta name="author" content="Willson Technology">
+    <title>Our Portfolio - Willson Technology</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23000' width='100' height='100'/><circle cx='50' cy='50' r='40' fill='%2300d4ff'/></svg>">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <div class="brand-logo me-2">
+                    <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                        <path d="M 30 15 Q 50 5, 65 20" stroke="#00d4ff" stroke-width="8" fill="none" stroke-linecap="round"/>
+                        <path d="M 65 20 Q 80 35, 75 60" stroke="#00d4ff" stroke-width="8" fill="none" stroke-linecap="round"/>
+                        <path d="M 75 60 Q 65 85, 40 80" stroke="#00d4ff" stroke-width="8" fill="none" stroke-linecap="round"/>
+                        <path d="M 40 80 Q 15 75, 25 50" stroke="#00d4ff" stroke-width="8" fill="none" stroke-linecap="round"/>
+                        <path d="M 25 50 Q 20 30, 30 15" stroke="#00d4ff" stroke-width="8" fill="none" stroke-linecap="round"/>
+                        <circle cx="50" cy="50" r="5" fill="#00d4ff"/>
+                        <line x1="35" y1="30" x2="65" y2="70" stroke="#00d4ff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+                        <line x1="65" y1="30" x2="35" y2="70" stroke="#00d4ff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+                    </svg>
+                </div>
+                <span class="fw-bold">Willson Technology</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="services-hero py-5" style="margin-top: 80px;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3 text-white">
+                        Our <span class="text-gradient">Portfolio</span>
+                    </h1>
+                    <p class="lead text-white mb-0">
+                        Explore our successful projects and see the impact we've made for our clients.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="services-detail py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-shop"></i>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>E-Commerce Platform</h5>
+                            <p class="text-muted small">Web Development</p>
+                            <p>A fully functional e-commerce platform with payment integration and inventory management.</p>
+                            <div class="mt-3">
+                                <p class="mb-2"><strong>Tech Stack:</strong> React, Node.js, MongoDB, Stripe</p>
+                                <p class="mb-2"><strong>Timeline:</strong> 6 months</p>
+                                <p><strong>Result:</strong> 30% increase in online sales</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-heart-pulse"></i>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Healthcare Mobile App</h5>
+                            <p class="text-muted small">Mobile Development</p>
+                            <p>Cross-platform mobile application for telemedicine and patient management.</p>
+                            <div class="mt-3">
+                                <p class="mb-2"><strong>Tech Stack:</strong> React Native, Firebase, AWS</p>
+                                <p class="mb-2"><strong>Timeline:</strong> 5 months</p>
+                                <p><strong>Result:</strong> 500K+ downloads</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-graph-up"></i>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Analytics Dashboard</h5>
+                            <p class="text-muted small">Cloud & AI</p>
+                            <p>Real-time analytics dashboard with machine learning insights and predictions.</p>
+                            <div class="mt-3">
+                                <p class="mb-2"><strong>Tech Stack:</strong> Vue.js, Python, TensorFlow, AWS</p>
+                                <p class="mb-2"><strong>Timeline:</strong> 4 months</p>
+                                <p><strong>Result:</strong> 50% faster data insights</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-chat-dots"></i>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>AI Chatbot System</h5>
+                            <p class="text-muted small">AI & Automation</p>
+                            <p>Intelligent chatbot powered by NLP for customer support automation.</p>
+                            <div class="mt-3">
+                                <p class="mb-2"><strong>Tech Stack:</strong> Python, NLP, WhatsApp API, GCP</p>
+                                <p class="mb-2"><strong>Timeline:</strong> 3 months</p>
+                                <p><strong>Result:</strong> 80% faster response times</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-file-earmark-pdf"></i>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Document Management System</h5>
+                            <p class="text-muted small">Web Development</p>
+                            <p>Enterprise-grade document management with OCR and full-text search.</p>
+                            <div class="mt-3">
+                                <p class="mb-2"><strong>Tech Stack:</strong> Angular, .NET, PostgreSQL, Azure</p>
+                                <p class="mb-2"><strong>Timeline:</strong> 7 months</p>
+                                <p><strong>Result:</strong> 90% time saved on document processing</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="placeholder-image">
+                                <i class="bi bi-controller"></i>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Gaming Platform</h5>
+                            <p class="text-muted small">Cloud Solutions</p>
+                            <p>Multiplayer gaming platform built on scalable cloud infrastructure.</p>
+                            <div class="mt-3">
+                                <p class="mb-2"><strong>Tech Stack:</strong> Unity, Node.js, AWS, WebSocket</p>
+                                <p class="mb-2"><strong>Timeline:</strong> 8 months</p>
+                                <p><strong>Result:</strong> 1M+ monthly active users</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="why-choose-us py-5" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title mb-3">Our Track Record</h2>
+                <p class="lead text-muted max-width-600">
+                    Proven success across industries and technologies.
+                </p>
+            </div>
+
+            <div class="row g-4 text-center">
+                <div class="col-md-6 col-lg-3">
+                    <div class="benefit-card">
+                        <h3 class="h2 fw-bold text-gradient mb-2">50+</h3>
+                        <h5>Projects Completed</h5>
+                        <p>Successfully delivered projects across various industries</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="benefit-card">
+                        <h3 class="h2 fw-bold text-gradient mb-2">40+</h3>
+                        <h5>Happy Clients</h5>
+                        <p>Trusted by businesses worldwide for their digital transformation</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="benefit-card">
+                        <h3 class="h2 fw-bold text-gradient mb-2">$50M+</h3>
+                        <h5>Client Revenue Generated</h5>
+                        <p>Solutions that drive real business growth and ROI</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="benefit-card">
+                        <h3 class="h2 fw-bold text-gradient mb-2">99.9%</h3>
+                        <h5>Uptime Guarantee</h5>
+                        <p>Reliable and scalable infrastructure for all projects</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="h1 fw-bold mb-3 text-white">Ready to Start Your Next Project?</h2>
+                    <p class="lead mb-4 text-white">
+                        Let's create something amazing together. Contact us to discuss your project requirements.
+                    </p>
+                    <a href="index.html#contact" class="btn btn-primary btn-lg btn-custom">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                    <h6 class="text-white mb-3">Navigation</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-white mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">Mobile Apps</a></li>
+                        <li><a href="services.html">Cloud Solutions</a></li>
+                        <li><a href="services.html">AI & Automation</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-white mb-3">Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-white mb-3">Follow Us</h6>
+                    <div class="social-links-footer">
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2026 Willson Technology. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <ul class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
