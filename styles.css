@@ -846,6 +846,290 @@ a:hover {
 }
 
 /* ================================================
+   SPECIAL EVENTS SECTION
+   ================================================ */
+
+.events-section {
+    background: linear-gradient(135deg, var(--bg-light) 0%, var(--white) 100%);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.events-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 6s ease-in-out infinite;
+}
+
+.events-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 8s ease-in-out infinite 1s;
+}
+
+.event-card-featured {
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 80px rgba(0, 212, 255, 0.15);
+    position: relative;
+    border: 2px solid transparent;
+    animation: slideInUp 0.8s ease-out;
+    transition: var(--transition);
+}
+
+.event-card-featured:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 30px 100px rgba(0, 212, 255, 0.25);
+    transform: translateY(-10px);
+}
+
+.event-card-featured::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-dark), var(--primary-color));
+    animation: shimmer 3s ease-in-out infinite;
+}
+
+.event-badge {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    z-index: 10;
+}
+
+.badge-text {
+    background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+    animation: pulse-badge 2s ease-in-out infinite;
+    display: inline-block;
+}
+
+@keyframes pulse-badge {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 12px 35px rgba(255, 107, 107, 0.6);
+    }
+}
+
+.event-content {
+    padding: 60px 50px;
+    position: relative;
+    z-index: 2;
+}
+
+.event-text {
+    position: relative;
+}
+
+.event-title {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--secondary-color);
+    line-height: 1.1;
+    margin-bottom: 10px;
+    animation: slideInUp 0.8s ease-out 0.2s backwards;
+}
+
+.event-title .highlight {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.event-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    font-weight: 500;
+    margin-bottom: 2rem;
+    animation: slideInUp 0.8s ease-out 0.4s backwards;
+}
+
+.event-details {
+    animation: slideInUp 0.8s ease-out 0.5s backwards;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.detail-item i {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+}
+
+.services-list {
+    list-style: none;
+    margin: 15px 0 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.services-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.services-list i {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+
+.event-offer {
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 212, 255, 0.05));
+    border: 2px solid var(--primary-color);
+    border-radius: 12px;
+    animation: slideInUp 0.8s ease-out 0.6s backwards;
+}
+
+.offer-text {
+    color: var(--secondary-color);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.discount-percentage {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    font-weight: 900;
+    animation: blink 1.5s ease-in-out infinite;
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.6;
+    }
+}
+
+@keyframes shimmer {
+    0%, 100% {
+        background: linear-gradient(90deg, var(--primary-color), var(--primary-dark), var(--primary-color));
+        background-size: 200% 100%;
+        background-position: 0% center;
+    }
+    50% {
+        background-position: 100% center;
+    }
+}
+
+.event-visual {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    animation: slideInRight 0.8s ease-out 0.3s backwards;
+}
+
+.event-illustration {
+    position: relative;
+    width: 280px;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.event-illustration i {
+    font-size: 12rem;
+    color: rgba(0, 212, 255, 0.15);
+    animation: float 4s ease-in-out infinite;
+    z-index: 1;
+    filter: drop-shadow(0 10px 40px rgba(0, 212, 255, 0.2));
+}
+
+.event-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(0, 212, 255, 0.2);
+    animation: slideInRight 0.8s ease-out 0.3s backwards;
+}
+
+.floating-element {
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(0, 212, 255, 0.05));
+    border: 2px solid rgba(0, 212, 255, 0.3);
+}
+
+.element-1 {
+    width: 200px;
+    height: 200px;
+    top: 20px;
+    left: 20px;
+    animation: rotate 8s linear infinite;
+}
+
+.element-2 {
+    width: 150px;
+    height: 150px;
+    bottom: 30px;
+    right: 30px;
+    animation: rotate 12s linear infinite reverse;
+}
+
+.element-3 {
+    width: 120px;
+    height: 120px;
+    top: 50%;
+    right: 50%;
+    animation: rotate 10s linear infinite;
+    opacity: 0.6;
+}
+
+.btn-custom.btn-lg {
+    padding: 15px 40px;
+    font-size: 1rem;
+    animation: slideInUp 0.8s ease-out 0.7s backwards;
+}
+
+/* ================================================
    ANIMATIONS & UTILITIES
    ================================================ */
 
@@ -941,6 +1225,32 @@ a:hover {
     .team-section {
         padding: 80px 0;
     }
+
+    .event-content {
+        padding: 40px 30px;
+    }
+
+    .event-title {
+        font-size: 2rem;
+    }
+
+    .event-subtitle {
+        font-size: 1rem;
+    }
+
+    .services-list {
+        grid-template-columns: 1fr;
+    }
+
+    .event-illustration {
+        margin-top: 30px;
+        width: 200px;
+        height: 200px;
+    }
+
+    .event-illustration i {
+        font-size: 8rem;
+    }
 }
 
 @media (max-width: 576px) {
@@ -997,6 +1307,67 @@ a:hover {
     .team-content {
         padding: 1.5rem;
     }
+
+    .event-content {
+        padding: 25px 20px;
+    }
+
+    .event-title {
+        font-size: 1.3rem;
+    }
+
+    .event-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .event-badge {
+        top: 15px;
+        right: 15px;
+    }
+
+    .badge-text {
+        padding: 8px 12px;
+        font-size: 0.7rem;
+    }
+
+    .services-list {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .event-visual {
+        min-height: 200px;
+    }
+
+    .event-illustration {
+        width: 150px;
+        height: 150px;
+    }
+
+    .event-illustration i {
+        font-size: 5rem;
+    }
+
+    .element-1 {
+        width: 120px;
+        height: 120px;
+    }
+
+    .element-2 {
+        width: 90px;
+        height: 90px;
+    }
+
+    .element-3 {
+        width: 70px;
+        height: 70px;
+    }
+
+    .btn-custom.btn-lg {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+}
 
     .social-links,
     .social-links-footer {
