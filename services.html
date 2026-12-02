@@ -3,20 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Willson Technology Services - Comprehensive software solutions for web development, mobile apps, cloud solutions, and AI automation.">
+    <meta name="description" content="Willson Technology Services - Web development, mobile apps, cloud infrastructure, AI automation, and engagement models.">
     <meta name="author" content="Willson Technology">
-    <title>Our Services - Willson Technology</title>
-    
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
-    
-    <!-- Custom CSS -->
+    <title>Our Services | Willson Technology</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link rel="stylesheet" href="styles.css">
-    
-    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/Modern_Creative_Technology_Logo-removebg-preview.png">
 </head>
 <body>
@@ -24,30 +17,24 @@
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="index.html">
-                <div class="brand-logo me-2">
-                    <img src="assets/Modern_Creative_Technology_Logo-removebg-preview.png" alt="Willson Technology Logo" class="logo-img" style="height: 60px; width: auto;">
+                <div class="brand-logo">
+                    <img src="assets/Modern_Creative_Technology_Logo-removebg-preview.png" alt="Willson Technology Logo" class="logo-img">
                 </div>
-                <span class="fw-bold">Willson Technology</span>
+                <span class="brand-text-accent">Willson Technology</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#portfolio">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#contact">Contact</a>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-primary nav-cta-btn" href="index.html#contact">Start a Project</a>
                     </li>
                 </ul>
             </div>
@@ -55,252 +42,192 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="services-hero py-5" style="margin-top: 80px;">
+    <section class="services-hero">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-8">
+                    <span class="section-eyebrow section-eyebrow-dark">Capabilities</span>
                     <h1 class="display-4 fw-bold mb-3 text-white">
                         Our <span class="text-gradient">Services</span>
                     </h1>
-                    <p class="lead text-white mb-0">
-                        Comprehensive software solutions tailored to transform your business and accelerate growth.
+                    <p class="lead text-white-50 mb-4">
+                        Practical software engineering, cloud reliability, and workflow automation built around your business model.
                     </p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="#web-development" class="btn btn-outline-light btn-sm">Web Development</a>
+                        <a href="#mobile-apps" class="btn btn-outline-light btn-sm">Mobile Apps</a>
+                        <a href="#cloud-solutions" class="btn btn-outline-light btn-sm">Cloud &amp; DevOps</a>
+                        <a href="#ai-automation" class="btn btn-outline-light btn-sm">AI &amp; Automation</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Services Detail Section -->
-    <section class="services-detail py-5">
+    <section class="services-detail">
         <div class="container">
             <!-- Service 1: Web Development -->
-            <div class="row mb-5 align-items-center service-item">
-                <div class="col-lg-6 mb-4 mb-lg-0">
+            <div id="web-development" class="row mb-5 align-items-center g-5 service-item">
+                <div class="col-lg-6">
                     <div class="service-image">
-                        <video width="100%" height="auto" autoplay muted loop playsinline style="border-radius: 12px; object-fit: cover;">
+                        <video autoplay muted loop playsinline>
                             <source src="assets/video/web.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
                         </video>
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <h2 class="section-title mb-3">Web Development</h2>
-                    <p class="lead mb-3">
-                        Build powerful, scalable web applications that drive user engagement and business results.
+                    <span class="section-eyebrow">01 / Web Engineering</span>
+                    <h2 class="section-title section-title-left mb-3">Web Development</h2>
+                    <p class="lead text-dark mb-3">
+                        Build fast, secure web platforms engineered for real customers, internal teams, and online payments.
                     </p>
-                    
-                    <h5 class="mt-4 mb-3">What We Offer:</h5>
                     <ul class="service-list">
-                        <li><strong>Responsive Design:</strong> Websites that look perfect on all devices and screen sizes</li>
-                        <li><strong>Modern Technologies:</strong> Built with React, PHP, Django, and Node.js</li>
-                        <li><strong>SEO Optimization:</strong> Ensure your site ranks well on search engines</li>
-                        <li><strong>Performance Optimization:</strong> Fast-loading sites that convert visitors into customers</li>
-                        <li><strong>Security:</strong> Enterprise-grade security and data protection</li>
-                        <li><strong>Maintenance & Support:</strong> Ongoing updates and technical support</li>
+                        <li><strong>Responsive UI/UX:</strong> <span class="text-muted">Accessible layouts tested across mobile, tablet, and desktop.</span></li>
+                        <li><strong>Modern Stacks:</strong> <span class="text-muted">React, Next.js, Django, PHP, and Node.js APIs.</span></li>
+                        <li><strong>Payment Integrations:</strong> <span class="text-muted">Paystack, MTN MoMo, Telecel Cash, and Stripe checkout.</span></li>
+                        <li><strong>SEO &amp; Speed:</strong> <span class="text-muted">Optimized assets, metadata, and Core Web Vitals.</span></li>
+                        <li><strong>Security &amp; Support:</strong> <span class="text-muted">HTTPS, role-based access control, and ongoing updates.</span></li>
                     </ul>
-
-                    <h5 class="mt-4 mb-3">Use Cases:</h5>
-                    <p>E-commerce platforms, SaaS applications, corporate websites, portals, dashboards, and progressive web apps.</p>
-
-                    <a href="index.html#contact" class="btn btn-primary btn-lg btn-custom mt-4">Get Started</a>
+                    <p class="small mt-3"><strong>Ideal for:</strong> E-commerce stores, SaaS portals, school &amp; clinic systems, and corporate sites.</p>
+                    <a href="index.html?service=Web+Development#contact" class="btn btn-primary btn-custom mt-2">
+                        Request Web Quote <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
                 </div>
             </div>
 
             <hr class="my-5">
 
             <!-- Service 2: Mobile App Development -->
-            <div class="row mb-5 align-items-center service-item flex-row-reverse">
-                <div class="col-lg-6 mb-4 mb-lg-0">
+            <div id="mobile-apps" class="row mb-5 align-items-center g-5 service-item flex-row-reverse">
+                <div class="col-lg-6">
                     <div class="service-image">
-                        <video width="100%" height="auto" autoplay muted loop playsinline style="border-radius: 12px; object-fit: cover;">
+                        <video autoplay muted loop playsinline>
                             <source src="assets/video/mobile.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
                         </video>
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <h2 class="section-title mb-3">Mobile App Development</h2>
-                    <p class="lead mb-3">
-                        Create engaging mobile experiences that connect with your users on the go.
+                    <span class="section-eyebrow">02 / Mobile Engineering</span>
+                    <h2 class="section-title section-title-left mb-3">Mobile App Development</h2>
+                    <p class="lead text-dark mb-3">
+                        Create intuitive iOS and Android apps designed for low-bandwidth resilience and daily engagement.
                     </p>
-                    
-                    <h5 class="mt-4 mb-3">What We Offer:</h5>
                     <ul class="service-list">
-                        <li><strong>iOS Development:</strong> Native apps optimized for Apple ecosystem</li>
-                        <li><strong>Android Development:</strong> High-performance apps for Android platform</li>
-                        <li><strong>Cross-Platform Solutions:</strong> Single codebase for multiple platforms with Flutter and React Native</li>
-                        <li><strong>App Store Optimization:</strong> Maximize downloads and visibility</li>
-                        <li><strong>Backend Integration:</strong> Seamless connection with your servers and APIs</li>
-                        <li><strong>User Experience Design:</strong> Intuitive interfaces that users love</li>
+                        <li><strong>Cross-Platform:</strong> <span class="text-muted">Single shared codebase in Flutter or React Native.</span></li>
+                        <li><strong>Offline-First Sync:</strong> <span class="text-muted">Reliable local caching that syncs when connectivity returns.</span></li>
+                        <li><strong>Push &amp; Alerts:</strong> <span class="text-muted">Firebase messaging, SMS alerts, and order notifications.</span></li>
+                        <li><strong>Store Deployment:</strong> <span class="text-muted">Full Google Play Store &amp; Apple App Store submission.</span></li>
+                        <li><strong>API &amp; Backend:</strong> <span class="text-muted">Secure authentication, media storage, and real-time sync.</span></li>
                     </ul>
-
-                    <h5 class="mt-4 mb-3">Use Cases:</h5>
-                    <p>Fitness trackers, food delivery apps, social networks, banking apps, productivity tools, and gaming applications.</p>
-
-                    <a href="index.html#contact" class="btn btn-primary btn-lg btn-custom mt-4">Get Started</a>
+                    <p class="small mt-3"><strong>Ideal for:</strong> Telehealth apps, delivery &amp; dispatch trackers, fintech wallets, and field-ops tools.</p>
+                    <a href="index.html?service=Mobile+App+Development#contact" class="btn btn-primary btn-custom mt-2">
+                        Request Mobile Quote <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
                 </div>
             </div>
 
             <hr class="my-5">
 
             <!-- Service 3: Cloud Solutions -->
-            <div class="row mb-5 align-items-center service-item">
-                <div class="col-lg-6 mb-4 mb-lg-0">
+            <div id="cloud-solutions" class="row mb-5 align-items-center g-5 service-item">
+                <div class="col-lg-6">
                     <div class="service-image">
-                        <video width="100%" height="auto" autoplay muted loop playsinline style="border-radius: 12px; object-fit: cover;">
+                        <video autoplay muted loop playsinline>
                             <source src="assets/video/cloud.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
                         </video>
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <h2 class="section-title mb-3">Cloud Solutions</h2>
-                    <p class="lead mb-3">
-                        Leverage the power of cloud technology to scale your business securely and efficiently.
+                    <span class="section-eyebrow">03 / Infrastructure</span>
+                    <h2 class="section-title section-title-left mb-3">Cloud &amp; DevOps Solutions</h2>
+                    <p class="lead text-dark mb-3">
+                        Move away from fragile single-server setups to automated, monitored, and cost-efficient cloud infrastructure.
                     </p>
-                    
-                    <h5 class="mt-4 mb-3">What We Offer:</h5>
                     <ul class="service-list">
-                        <li><strong>Cloud Migration:</strong> Seamlessly move from on-premises to cloud infrastructure</li>
-                        <li><strong>Multi-Cloud Strategy:</strong> Work with AWS, Azure, Google Cloud, and more</li>
-                        <li><strong>Infrastructure as Code:</strong> Automated, repeatable infrastructure deployment</li>
-                        <li><strong>DevOps Implementation:</strong> Streamlined development and deployment pipelines</li>
-                        <li><strong>Disaster Recovery:</strong> Business continuity with automated backups</li>
-                        <li><strong>Cost Optimization:</strong> Maximize ROI and minimize cloud expenses</li>
+                        <li><strong>Cloud Migration:</strong> <span class="text-muted">Zero-downtime transition to AWS, Google Cloud, or Render.</span></li>
+                        <li><strong>CI/CD Pipelines:</strong> <span class="text-muted">Automated builds, tests, and safe rollbacks via GitHub Actions.</span></li>
+                        <li><strong>Containerization:</strong> <span class="text-muted">Dockerized workloads for predictable staging and production.</span></li>
+                        <li><strong>Backups &amp; Recovery:</strong> <span class="text-muted">Encrypted automated database snapshots and health alerts.</span></li>
+                        <li><strong>Cost Audits:</strong> <span class="text-muted">Right-sized compute and storage to avoid wasted monthly spend.</span></li>
                     </ul>
-
-                    <h5 class="mt-4 mb-3">Use Cases:</h5>
-                    <p>Enterprise migrations, startup infrastructure, data warehousing, content delivery, and disaster recovery planning.</p>
-
-                    <a href="index.html#contact" class="btn btn-primary btn-lg btn-custom mt-4">Get Started</a>
+                    <p class="small mt-3"><strong>Ideal for:</strong> Growing SaaS teams, multi-branch POS sync, and legacy server upgrades.</p>
+                    <a href="index.html?service=Cloud+%26+DevOps#contact" class="btn btn-primary btn-custom mt-2">
+                        Request Cloud Audit <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
                 </div>
             </div>
 
             <hr class="my-5">
 
             <!-- Service 4: AI & Automation -->
-            <div class="row mb-5 align-items-center service-item flex-row-reverse">
-                <div class="col-lg-6 mb-4 mb-lg-0">
+            <div id="ai-automation" class="row align-items-center g-5 service-item flex-row-reverse">
+                <div class="col-lg-6">
                     <div class="service-image">
-                        <video width="100%" height="auto" autoplay muted loop playsinline style="border-radius: 12px; object-fit: cover;">
+                        <video autoplay muted loop playsinline>
                             <source src="assets/video/auto.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
                         </video>
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <h2 class="section-title mb-3">AI & Automation</h2>
-                    <p class="lead mb-3">
-                        Transform your business with intelligent automation and machine learning insights.
+                    <span class="section-eyebrow">04 / Intelligent Systems</span>
+                    <h2 class="section-title section-title-left mb-3">AI &amp; Workflow Automation</h2>
+                    <p class="lead text-dark mb-3">
+                        Put practical AI and automation to work across customer support, document archives, and sales reporting.
                     </p>
-                    
-                    <h5 class="mt-4 mb-3">What We Offer:</h5>
                     <ul class="service-list">
-                        <li><strong>Machine Learning Models:</strong> Predictive analytics and pattern recognition</li>
-                        <li><strong>Natural Language Processing:</strong> Chatbots, sentiment analysis, and text understanding</li>
-                        <li><strong>Computer Vision:</strong> Image recognition, object detection, and visual analysis</li>
-                        <li><strong>Process Automation:</strong> RPA and workflow automation to reduce manual tasks</li>
-                        <li><strong>Data Analysis:</strong> Extract insights from your data to drive decisions</li>
-                        <li><strong>AI Integration:</strong> Incorporate AI into existing applications</li>
+                        <li><strong>WhatsApp &amp; Web Bots:</strong> <span class="text-muted">24/7 customer inquiry handling with human handoff.</span></li>
+                        <li><strong>OCR Document Indexing:</strong> <span class="text-muted">Convert scanned records and receipts into searchable data.</span></li>
+                        <li><strong>Predictive Analytics:</strong> <span class="text-muted">Demand forecasting and anomaly alerts from sales data.</span></li>
+                        <li><strong>Workflow Integrations:</strong> <span class="text-muted">Connect CRM, invoicing, spreadsheets, and email automatically.</span></li>
                     </ul>
-
-                    <h5 class="mt-4 mb-3">Use Cases:</h5>
-                    <p>Customer service chatbots, predictive maintenance, fraud detection, recommendation engines, demand forecasting, and document processing.</p>
-
-                    <a href="index.html#contact" class="btn btn-primary btn-lg btn-custom mt-4">Get Started</a>
+                    <p class="small mt-3"><strong>Ideal for:</strong> Logistics desks, schools, clinics, and high-volume retail teams.</p>
+                    <a href="index.html?service=AI+%26+Automation#contact" class="btn btn-primary btn-custom mt-2">
+                        Explore AI Automation <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us Section -->
-    <section class="why-choose-us py-5" style="background: var(--bg-light);">
+    <!-- Engagement Models Section -->
+    <section class="py-5" style="background: var(--bg-light);">
         <div class="container">
             <div class="text-center mb-5">
-                <h2 class="section-title mb-3">Why Choose Willson Technology?</h2>
-                <p class="lead text-muted max-width-600">
-                    We combine expertise, innovation, and dedication to deliver exceptional results.
+                <span class="section-eyebrow">Flexible Collaboration</span>
+                <h2 class="section-title mb-3">How Clients Engage Us</h2>
+                <p class="lead max-width-600">
+                    Choose an engagement model matched to your project stage and internal capacity.
                 </p>
             </div>
 
             <div class="row g-4">
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
-                        <div class="benefit-icon">
-                            <i class="bi bi-award"></i>
-                        </div>
-                        <h5 class="mt-3">Experienced Team</h5>
-                        <p>Seasoned professionals with 10+ years of experience in software development.</p>
+                        <div class="benefit-icon"><i class="bi bi-box-seam"></i></div>
+                        <h5>Fixed-Scope MVP</h5>
+                        <p class="small mb-0">Clear milestone pricing and fixed launch timeline for new websites, storefronts, and v1 mobile apps.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
-                        <div class="benefit-icon">
-                            <i class="bi bi-lightning-charge"></i>
-                        </div>
-                        <h5 class="mt-3">Fast Delivery</h5>
-                        <p>Agile methodology ensures rapid development and quick time-to-market.</p>
+                        <div class="benefit-icon"><i class="bi bi-arrow-repeat"></i></div>
+                        <h5>Monthly Care &amp; SLA</h5>
+                        <p class="small mb-0">Ongoing feature iterations, uptime monitoring, security patches, and priority technical support.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
-                        <div class="benefit-icon">
-                            <i class="bi bi-shield-check"></i>
-                        </div>
-                        <h5 class="mt-3">Security First</h5>
-                        <p>Enterprise-grade security and compliance with industry standards.</p>
+                        <div class="benefit-icon"><i class="bi bi-people-fill"></i></div>
+                        <h5>Dedicated Engineers</h5>
+                        <p class="small mb-0">Augment your internal team with full-stack, mobile, or UI/UX specialists integrated into your workflow.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
-                        <div class="benefit-icon">
-                            <i class="bi bi-graph-up"></i>
-                        </div>
-                        <h5 class="mt-3">Proven Results</h5>
-                        <p>50+ successful projects and satisfied clients worldwide.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="why-choose-us py-5" style="background: var(--bg-light);">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title mb-3">By The Numbers</h2>
-                <p class="lead text-muted max-width-600">
-                    Our commitment to excellence reflected in our achievements.
-                </p>
-            </div>
-
-            <div class="row g-4 text-center">
-                <div class="col-md-6 col-lg-3">
-                    <div class="benefit-card">
-                        <h3 class="h2 fw-bold text-gradient mb-2">5+</h3>
-                        <h5>Years in Business</h5>
-                        <p>Continuously delivering excellence since 2020</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="benefit-card">
-                        <h3 class="h2 fw-bold text-gradient mb-2">10+</h3>
-                        <h5>Projects Completed</h5>
-                        <p>Diverse solutions across industries</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="benefit-card">
-                        <h3 class="h2 fw-bold text-gradient mb-2">20+</h3>
-                        <h5>Happy Clients</h5>
-                        <p>Trusted by businesses worldwide</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="benefit-card">
-                        <h3 class="h2 fw-bold text-gradient mb-2">2</h3>
-                        <h5>Countries Served</h5>
-                        <p>Global presence with local expertise</p>
+                        <div class="benefit-icon"><i class="bi bi-mortarboard"></i></div>
+                        <h5>Tech Training Cohorts</h5>
+                        <p class="small mb-0">Practical coding bootcamps for JHS leavers, schools, and teams adopting modern digital tools.</p>
                     </div>
                 </div>
             </div>
@@ -308,13 +235,13 @@
     </section>
 
     <!-- CTA Section -->
-    <section class="cta-section py-5">
+    <section class="cta-section">
         <div class="container">
             <div class="row">
                 <div class="col-lg-8 mx-auto text-center">
-                    <h2 class="h1 fw-bold mb-3 text-white">Ready to Transform Your Business?</h2>
-                    <p class="lead mb-4 text-white">
-                        Let's discuss how our services can help you achieve your business goals.
+                    <h2 class="fw-bold mb-3 text-white">Ready to Scope Your Next Build?</h2>
+                    <p class="lead mb-4 text-white-50">
+                        Share your objectives and receive a tailored technical recommendation and estimate.
                     </p>
                     <a href="index.html#contact" class="btn btn-primary btn-lg btn-custom">Contact Us Today</a>
                 </div>
@@ -326,97 +253,62 @@
     <footer class="footer py-5">
         <div class="container">
             <div class="row g-4 mb-4">
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Navigation</h6>
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="text-white mb-3">Willson Technology</h6>
+                    <p class="small mb-3" style="color: rgba(203, 213, 225, 0.78);">
+                        Software engineering, cloud architecture, AI automation, and practical coding education based in Asuoyeboa, Kumasi, Ghana.
+                    </p>
+                    <p class="small mb-0" style="color: rgba(203, 213, 225, 0.78);">
+                        <i class="bi bi-telephone me-2 text-info"></i>+233 59 491 1261<br>
+                        <i class="bi bi-envelope me-2 text-info"></i>willsontechnology@gmail.com
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="text-white mb-3">Company</h6>
                     <ul class="list-unstyled">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="index.html#about">About</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="index.html#portfolio">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#events">JHS Course</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Services</h6>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white mb-3">Services &amp; Support</h6>
                     <ul class="list-unstyled">
-                        <li><a href="#web-development">Web Development</a></li>
-                        <li><a href="#mobile-apps">Mobile Apps</a></li>
-                        <li><a href="#cloud-solutions">Cloud Solutions</a></li>
-                        <li><a href="#ai-automation">AI & Automation</a></li>
+                        <li><a href="services.html#web-development">Web Development</a></li>
+                        <li><a href="services.html#mobile-apps">Mobile Apps</a></li>
+                        <li><a href="services.html#cloud-solutions">Cloud &amp; DevOps</a></li>
+                        <li><a href="faq.html">FAQ &amp; Client Support</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Resources</h6>
-                    <ul class="list-unstyled">
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Support</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Follow Us</h6>
-                    <div class="social-links-footer">
-                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
-                        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white mb-3">Connect</h6>
+                    <div class="social-links-footer mb-3">
+                        <a href="https://linkedin.com/in/william-afoakwa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/Tech-willson20" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://wa.me/233594911261" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        <a href="mailto:willsontechnology@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
                     </div>
+                    <a href="index.html#contact" class="btn btn-outline-light btn-sm">Start a Project</a>
                 </div>
             </div>
-
             <hr class="footer-divider">
-
             <div class="row align-items-center">
                 <div class="col-md-6 text-center text-md-start">
-                    <p class="mb-0">&copy; 2026 Willson Technology. All rights reserved.</p>
+                    <p class="mb-0 small" style="color: rgba(203, 213, 225, 0.72);">&copy; 2026 Willson Technology. All rights reserved.</p>
                 </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <ul class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3">
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms of Service</a></li>
-                        <li><a href="#">Cookie Policy</a></li>
+                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                    <ul class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3 mb-0">
+                        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                        <li><a href="legal.html#terms">Terms of Service</a></li>
+                        <li><a href="legal.html#cookies">Cookie Policy</a></li>
                     </ul>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- Custom JavaScript -->
-    <script>
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Add scroll animation to elements
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -100px 0px'
-        };
-
-        const observer = new IntersectionObserver(function(entries) {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('fade-in');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.benefit-card, .service-item').forEach(el => {
-            observer.observe(el);
-        });
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>

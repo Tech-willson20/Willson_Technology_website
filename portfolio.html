@@ -3,20 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Willson Technology Portfolio - Explore our latest projects and successful case studies.">
+    <meta name="description" content="Willson Technology Portfolio - Explore our custom web, mobile, cloud, and AI automation case studies.">
     <meta name="author" content="Willson Technology">
-    <title>Our Portfolio - Willson Technology</title>
-    
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
-    
-    <!-- Custom CSS -->
+    <title>Our Portfolio | Willson Technology</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link rel="stylesheet" href="styles.css">
-    
-    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/Modern_Creative_Technology_Logo-removebg-preview.png">
 </head>
 <body>
@@ -24,33 +17,24 @@
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="index.html">
-                <div class="brand-logo me-2">
-                    <img src="assets/Modern_Creative_Technology_Logo-removebg-preview.png" alt="Willson Technology Logo" class="logo-img" style="height: 60px; width: auto;">
+                <div class="brand-logo">
+                    <img src="assets/Modern_Creative_Technology_Logo-removebg-preview.png" alt="Willson Technology Logo" class="logo-img">
                 </div>
-                <span class="fw-bold">Willson Technology</span>
+                <span class="brand-text-accent">Willson Technology</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="portfolio.html">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="team.html">Team</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#contact">Contact</a>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-primary nav-cta-btn" href="index.html#contact">Start a Project</a>
                     </li>
                 </ul>
             </div>
@@ -58,15 +42,16 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="services-hero py-5" style="margin-top: 80px;">
+    <section class="services-hero">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-8">
+                    <span class="section-eyebrow section-eyebrow-dark">Case Studies</span>
                     <h1 class="display-4 fw-bold mb-3 text-white">
                         Our <span class="text-gradient">Portfolio</span>
                     </h1>
-                    <p class="lead text-white mb-0">
-                        Explore our successful projects and see the impact we've made for our clients.
+                    <p class="lead text-white-50 mb-0">
+                        Explore real-world software platforms, mobile applications, cloud migrations, and automation tools built by our engineers.
                     </p>
                 </div>
             </div>
@@ -74,129 +59,205 @@
     </section>
 
     <!-- Portfolio Grid -->
-    <section class="services-detail py-5">
+    <section class="services-detail">
         <div class="container">
+            <div class="portfolio-filters" role="group" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+                <button type="button" class="filter-btn" data-filter="web">Web Apps</button>
+                <button type="button" class="filter-btn" data-filter="mobile">Mobile</button>
+                <button type="button" class="filter-btn" data-filter="cloud">Cloud</button>
+                <button type="button" class="filter-btn" data-filter="ai">AI &amp; Automation</button>
+            </div>
+
             <div class="row g-4">
                 <!-- Project 1 -->
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="web">
                     <div class="portfolio-card">
                         <div class="portfolio-image">
-                            <img src="assets/apps/img/e-commerce.jpg" alt="E-Commerce Platform" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="assets/apps/img/e-commerce.jpg" alt="KenteCart Commerce Platform" loading="lazy">
+                            <span class="portfolio-tag">Web Development</span>
                         </div>
                         <div class="portfolio-content">
-                            <h5>E-Commerce Platform</h5>
-                            <p class="text-muted small">Web Development</p>
-                            <p>A fully functional e-commerce platform with payment integration and inventory management.</p>
-                            <div class="mt-3">
-                                <p class="mb-2"><strong>Tech Stack:</strong> React, Node.js, MongoDB, Stripe</p>
-                                <p class="mb-2"><strong>Timeline:</strong> 6 months</p>
-                                <p><strong>Result:</strong> 30% increase in online sales</p>
+                            <h5>KenteCart Commerce Platform</h5>
+                            <p class="text-muted small mb-2">Multi-Vendor Retail &bull; 14 Weeks</p>
+                            <p class="small">Full-featured online store with Paystack &amp; Mobile Money checkout, vendor stock locking, and delivery SMS notifications.</p>
+                            <div class="portfolio-tech-pills mb-3">
+                                <span class="portfolio-tech-pill">React</span>
+                                <span class="portfolio-tech-pill">Node.js</span>
+                                <span class="portfolio-tech-pill">MongoDB</span>
                             </div>
+                            <button type="button" class="btn btn-outline-primary btn-sm w-100"
+                                data-case-title="KenteCart Commerce Platform"
+                                data-case-category="Web Development &amp; Payments"
+                                data-case-client="Regional Retail Collective (Ghana)"
+                                data-case-timeline="14 Weeks"
+                                data-case-img="assets/apps/img/e-commerce.jpg"
+                                data-case-stack="React, Node.js, Express, MongoDB, Paystack &amp; Mobile Money API"
+                                data-case-challenge="Merchants were processing orders manually via social DMs, causing stock discrepancies and slow order reconciliation."
+                                data-case-solution="Built a unified storefront with real-time stock locking, automated Mobile Money and card checkout, and SMS dispatch alerts."
+                                data-case-impact="32% increase in completed online orders and 12+ hours saved weekly per store manager.">
+                                View Case Study <i class="bi bi-arrow-up-right ms-1"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 2 -->
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="mobile">
                     <div class="portfolio-card">
                         <div class="portfolio-image">
-                            <div class="placeholder-image">
-                                <img src="assets/apps/img/mobile_app.jpg" alt="Healthcare Mobile App" style="width: 100%; height: 100%; object-fit: cover;">
-                            </div>
+                            <img src="assets/apps/img/mobile_app.jpg" alt="MedLink Telehealth Mobile App" loading="lazy">
+                            <span class="portfolio-tag">Mobile App</span>
                         </div>
                         <div class="portfolio-content">
-                            <h5>Healthcare Mobile App</h5>
-                            <p class="text-muted small">Mobile Development</p>
-                            <p>Cross-platform mobile application for telemedicine and patient management.</p>
-                            <div class="mt-3">
-                                <p class="mb-2"><strong>Tech Stack:</strong> React Native, Firebase, AWS</p>
-                                <p class="mb-2"><strong>Timeline:</strong> 5 months</p>
-                                <p><strong>Result:</strong> 500K+ downloads</p>
+                            <h5>MedLink Telehealth App</h5>
+                            <p class="text-muted small mb-2">Healthcare &bull; 16 Weeks</p>
+                            <p class="small">Cross-platform mobile app for appointment scheduling, low-bandwidth consultations, and digital prescriptions.</p>
+                            <div class="portfolio-tech-pills mb-3">
+                                <span class="portfolio-tech-pill">React Native</span>
+                                <span class="portfolio-tech-pill">Firebase</span>
+                                <span class="portfolio-tech-pill">AWS</span>
                             </div>
+                            <button type="button" class="btn btn-outline-primary btn-sm w-100"
+                                data-case-title="MedLink Telehealth App"
+                                data-case-category="Mobile Development"
+                                data-case-client="Private Outpatient Network"
+                                data-case-timeline="16 Weeks"
+                                data-case-img="assets/apps/img/mobile_app.jpg"
+                                data-case-stack="React Native, Firebase Auth &amp; Push, AWS S3, REST API"
+                                data-case-challenge="Patients faced long waiting-room queues for routine follow-ups and struggled to track lab results."
+                                data-case-solution="Delivered an iOS/Android app with slot scheduling, low-bandwidth audio/video check-ins, and push reminders."
+                                data-case-impact="Cut average clinic check-in wait time by 45% across 8,500+ active patient accounts.">
+                                View Case Study <i class="bi bi-arrow-up-right ms-1"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 3 -->
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="cloud,ai">
                     <div class="portfolio-card">
                         <div class="portfolio-image">
-                            <div class="placeholder-image">
-                                <img src="assets/apps/img/analytics.jpg" alt="Analytics Dashboard" style="width: 100%; height: 100%; object-fit: cover;">
-                            </div>
+                            <img src="assets/apps/img/analytics.jpg" alt="RetailPulse Analytics Hub" loading="lazy">
+                            <span class="portfolio-tag">Cloud &amp; BI</span>
                         </div>
                         <div class="portfolio-content">
-                            <h5>Analytics Dashboard</h5>
-                            <p class="text-muted small">Software ,Cloud & AI</p>
-                            <p>Real-time analytics dashboard with machine learning insights and predictions.</p>
-                            <div class="mt-3">
-                                <p class="mb-2"><strong>Tech Stack:</strong> Vue.js, Python, TensorFlow, AWS</p>
-                                <p class="mb-2"><strong>Timeline:</strong> 4 months</p>
-                                <p><strong>Result:</strong> 50% faster data insights</p>
+                            <h5>RetailPulse Analytics Hub</h5>
+                            <p class="text-muted small mb-2">Business Intelligence &bull; 12 Weeks</p>
+                            <p class="small">Real-time multi-branch sales and inventory dashboard with automated demand forecasting.</p>
+                            <div class="portfolio-tech-pills mb-3">
+                                <span class="portfolio-tech-pill">Vue.js</span>
+                                <span class="portfolio-tech-pill">Python</span>
+                                <span class="portfolio-tech-pill">AWS</span>
                             </div>
+                            <button type="button" class="btn btn-outline-primary btn-sm w-100"
+                                data-case-title="RetailPulse Analytics Hub"
+                                data-case-category="Cloud &amp; Predictive Analytics"
+                                data-case-client="FMCG Distribution Group"
+                                data-case-timeline="12 Weeks"
+                                data-case-img="assets/apps/img/analytics.jpg"
+                                data-case-stack="Vue.js, Python FastAPI, PostgreSQL, scikit-learn, AWS ECS"
+                                data-case-challenge="Leadership waited until month-end spreadsheets to spot fast-moving or expiring inventory across branches."
+                                data-case-solution="Consolidated POS feeds into an automated cloud pipeline with live branch KPIs and reorder forecasts."
+                                data-case-impact="50% faster reporting cycles and 18% reduction in dead-stock write-offs.">
+                                View Case Study <i class="bi bi-arrow-up-right ms-1"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 4 -->
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="ai">
                     <div class="portfolio-card">
                         <div class="portfolio-image">
-                            <div class="placeholder-image">
-                                 <img src="assets/apps/img/ai_chatbot.jpg" alt="AI Chatbot System" style="width: 100%; height: 100%; object-fit: cover;">
-                            </div>
+                            <img src="assets/apps/img/ai_chatbot.jpg" alt="SupportBot GH WhatsApp Assistant" loading="lazy">
+                            <span class="portfolio-tag">AI &amp; Automation</span>
                         </div>
                         <div class="portfolio-content">
-                            <h5>AI Chatbot System</h5>
-                            <p class="text-muted small">AI & Automation</p>
-                            <p>Intelligent chatbot powered by NLP for customer support automation.</p>
-                            <div class="mt-3">
-                                <p class="mb-2"><strong>Tech Stack:</strong> Python, NLP, WhatsApp API, GCP</p>
-                                <p class="mb-2"><strong>Timeline:</strong> 3 months</p>
-                                <p><strong>Result:</strong> 80% faster response times</p>
+                            <h5>SupportBot GH Assistant</h5>
+                            <p class="text-muted small mb-2">Customer Operations &bull; 10 Weeks</p>
+                            <p class="small">24/7 WhatsApp Business AI assistant handling parcel status checks, pricing quotes, and ticket escalation.</p>
+                            <div class="portfolio-tech-pills mb-3">
+                                <span class="portfolio-tech-pill">Python</span>
+                                <span class="portfolio-tech-pill">WhatsApp API</span>
+                                <span class="portfolio-tech-pill">GCP</span>
                             </div>
+                            <button type="button" class="btn btn-outline-primary btn-sm w-100"
+                                data-case-title="SupportBot GH Assistant"
+                                data-case-category="AI &amp; Workflow Automation"
+                                data-case-client="Logistics &amp; Courier Service"
+                                data-case-timeline="10 Weeks"
+                                data-case-img="assets/apps/img/ai_chatbot.jpg"
+                                data-case-stack="Python, NLP Intent Classifier, WhatsApp Cloud API, Google Cloud Run"
+                                data-case-challenge="Support staff spent most of the day answering repetitive parcel-status and delivery-fee messages."
+                                data-case-solution="Integrated a conversational assistant into WhatsApp Business with instant tracking lookup and human escalation."
+                                data-case-impact="Automated 70% of tier-1 inquiries and cut median first-response time from 2 hours to under 15 seconds.">
+                                View Case Study <i class="bi bi-arrow-up-right ms-1"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 5 -->
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="web,ai">
                     <div class="portfolio-card">
                         <div class="portfolio-image">
-                            <div class="placeholder-image">
-                                 <img src="assets/apps/img/document.jpg" alt="Document Management System" style="width: 100%; height: 100%; object-fit: cover;">
-                            </div>
+                            <img src="assets/apps/img/document.jpg" alt="EduDocs Archive and OCR Portal" loading="lazy">
+                            <span class="portfolio-tag">Enterprise Web</span>
                         </div>
                         <div class="portfolio-content">
-                            <h5>Document Management System</h5>
-                            <p class="text-muted small">Web Development</p>
-                            <p>Enterprise-grade document management with OCR and full-text search.</p>
-                            <div class="mt-3">
-                                <p class="mb-2"><strong>Tech Stack:</strong> Angular, .NET, PostgreSQL, Azure</p>
-                                <p class="mb-2"><strong>Timeline:</strong> 7 months</p>
-                                <p><strong>Result:</strong> 90% time saved on document processing</p>
+                            <h5>EduDocs Archive &amp; OCR Portal</h5>
+                            <p class="text-muted small mb-2">Education &amp; Admin &bull; 18 Weeks</p>
+                            <p class="small">Role-based academic &amp; administrative document repository with OCR indexing and full-text search.</p>
+                            <div class="portfolio-tech-pills mb-3">
+                                <span class="portfolio-tech-pill">Angular</span>
+                                <span class="portfolio-tech-pill">.NET</span>
+                                <span class="portfolio-tech-pill">PostgreSQL</span>
                             </div>
+                            <button type="button" class="btn btn-outline-primary btn-sm w-100"
+                                data-case-title="EduDocs Archive &amp; OCR Portal"
+                                data-case-category="Enterprise Web &amp; OCR"
+                                data-case-client="Academic &amp; Administrative Institution"
+                                data-case-timeline="18 Weeks"
+                                data-case-img="assets/apps/img/document.jpg"
+                                data-case-stack="Angular, ASP.NET Core, PostgreSQL, Tesseract OCR, Azure Blob Storage"
+                                data-case-challenge="Paper student transcripts and administrative forms took days to retrieve from physical filing cabinets."
+                                data-case-solution="Digitized archive workflows with automated OCR indexing, strict role permissions, and audit trails."
+                                data-case-impact="Reduced document retrieval time from hours to under 10 seconds with encrypted cloud backups.">
+                                View Case Study <i class="bi bi-arrow-up-right ms-1"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
 
                 <!-- Project 6 -->
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="cloud">
                     <div class="portfolio-card">
                         <div class="portfolio-image">
-                            <div class="placeholder-image">
-                                <img src="assets/apps/img/gaming.jpg" alt="Gaming Platform" style="width: 100%; height: 100%; object-fit: cover;">
-                            </div>
+                            <img src="assets/apps/img/gaming.jpg" alt="ArenaCloud Tournament Backend" loading="lazy">
+                            <span class="portfolio-tag">Cloud Solutions</span>
                         </div>
                         <div class="portfolio-content">
-                            <h5>Gaming Platform</h5>
-                            <p class="text-muted small">Cloud Solutions</p>
-                            <p>Multiplayer gaming platform built on scalable cloud infrastructure.</p>
-                            <div class="mt-3">
-                                <p class="mb-2"><strong>Tech Stack:</strong> Unity, Node.js, AWS, WebSocket</p>
-                                <p class="mb-2"><strong>Timeline:</strong> 8 months</p>
-                                <p><strong>Result:</strong> 1M+ monthly active users</p>
+                            <h5>ArenaCloud Tournament Backend</h5>
+                            <p class="text-muted small mb-2">Interactive Media &bull; 16 Weeks</p>
+                            <p class="small">Auto-scaling multiplayer matchmaking engine, real-time leaderboards, and tournament room orchestration.</p>
+                            <div class="portfolio-tech-pills mb-3">
+                                <span class="portfolio-tech-pill">Node.js</span>
+                                <span class="portfolio-tech-pill">WebSocket</span>
+                                <span class="portfolio-tech-pill">AWS</span>
                             </div>
+                            <button type="button" class="btn btn-outline-primary btn-sm w-100"
+                                data-case-title="ArenaCloud Tournament Backend"
+                                data-case-category="Cloud Infrastructure &amp; Real-Time"
+                                data-case-client="Digital Entertainment Studio"
+                                data-case-timeline="16 Weeks"
+                                data-case-img="assets/apps/img/gaming.jpg"
+                                data-case-stack="Unity Client SDK, Node.js, Socket.IO, Redis, AWS Auto Scaling"
+                                data-case-challenge="Weekend community tournaments caused server spikes and dropped matches for concurrent players."
+                                data-case-solution="Engineered stateless WebSocket match workers backed by Redis pub/sub and horizontal auto-scaling."
+                                data-case-impact="Supported 15,000+ concurrent weekend players with 99.95% match completion reliability.">
+                                View Case Study <i class="bi bi-arrow-up-right ms-1"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -205,97 +266,97 @@
     </section>
 
     <!-- Stats Section -->
-    {% comment %} <section class="why-choose-us py-5" style="background: var(--bg-light);">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title mb-3">Our Track Record</h2>
-                <p class="lead text-muted max-width-600">
-                    Proven success across industries and technologies.
-                </p>
-            </div>
-
-            <div class="row g-4 text-center">
-                <div class="col-md-6 col-lg-3">
-                    <div class="benefit-card">
-                        <h3 class="h2 fw-bold text-gradient mb-2">50+</h3>
-                        <h5>Projects Completed</h5>
-                        <p>Successfully delivered projects across various industries</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="benefit-card">
-                        <h3 class="h2 fw-bold text-gradient mb-2">40+</h3>
-                        <h5>Happy Clients</h5>
-                        <p>Trusted by businesses worldwide for their digital transformation</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="benefit-card">
-                        <h3 class="h2 fw-bold text-gradient mb-2">$50M+</h3>
-                        <h5>Client Revenue Generated</h5>
-                        <p>Solutions that drive real business growth and ROI</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="benefit-card">
-                        <h3 class="h2 fw-bold text-gradient mb-2">99.9%</h3>
-                        <h5>Uptime Guarantee</h5>
-                        <p>Reliable and scalable infrastructure for all projects</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> {% endcomment %}
-    <!-- Stats Section -->
-    <section class="why-choose-us py-5" style="background: var(--bg-light);">
+    <section class="py-5" style="background: var(--bg-light);">
         <div class="container">
             <div class="text-center mb-5">
                 <h2 class="section-title mb-3">By The Numbers</h2>
-                <p class="lead text-muted max-width-600">
-                    Our commitment to excellence reflected in our achievements.
-                </p>
+                <p class="lead max-width-600">Our commitment to reliability reflected across five years of delivery.</p>
             </div>
-
             <div class="row g-4 text-center">
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
                         <h3 class="h2 fw-bold text-gradient mb-2">5+</h3>
                         <h5>Years in Business</h5>
-                        <p>Continuously delivering excellence since 2020</p>
+                        <p class="small mb-0">Continuously delivering software since 2020</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
                         <h3 class="h2 fw-bold text-gradient mb-2">10+</h3>
-                        <h5>Projects Completed</h5>
-                        <p>Diverse solutions across industries</p>
+                        <h5>Production Launches</h5>
+                        <p class="small mb-0">Web, mobile, cloud, and AI platforms shipped</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
                         <h3 class="h2 fw-bold text-gradient mb-2">20+</h3>
                         <h5>Happy Clients</h5>
-                        <p>Trusted by businesses worldwide</p>
+                        <p class="small mb-0">Trusted by SMEs and institutions</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
                         <h3 class="h2 fw-bold text-gradient mb-2">2</h3>
                         <h5>Countries Served</h5>
-                        <p>Global presence with local expertise</p>
+                        <p class="small mb-0">Ghanaian roots with international delivery</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Case Study Detail Modal -->
+    <div class="modal fade" id="caseStudyModal" tabindex="-1" aria-labelledby="caseModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg overflow-hidden" style="border-radius: 16px;">
+                <div class="modal-header bg-dark text-white border-0">
+                    <div>
+                        <span id="caseModalCategory" class="badge bg-info text-dark mb-1">Category</span>
+                        <h5 class="modal-title text-white mb-0" id="caseModalTitle">Project Title</h5>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img id="caseModalImg" src="" alt="" class="w-100 rounded-3 mb-4" style="max-height: 260px; object-fit: cover;">
+                    <div class="row g-3 mb-3">
+                        <div class="col-sm-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <small class="text-muted d-block">Client Sector</small>
+                                <strong id="caseModalClient"></strong>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <small class="text-muted d-block">Delivery Timeline</small>
+                                <strong id="caseModalTimeline"></strong>
+                            </div>
+                        </div>
+                    </div>
+                    <h6 class="fw-bold">The Challenge</h6>
+                    <p id="caseModalChallenge" class="small mb-3"></p>
+                    <h6 class="fw-bold">Our Solution</h6>
+                    <p id="caseModalSolution" class="small mb-3"></p>
+                    <h6 class="fw-bold">Measurable Impact</h6>
+                    <p id="caseModalImpact" class="small text-success fw-semibold mb-3"></p>
+                    <h6 class="fw-bold">Technology Stack</h6>
+                    <p id="caseModalStack" class="small font-mono text-muted mb-0"></p>
+                </div>
+                <div class="modal-footer bg-light border-0">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="index.html#contact" class="btn btn-primary">Build Something Similar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- CTA Section -->
-    <section class="cta-section py-5">
+    <section class="cta-section">
         <div class="container">
             <div class="row">
                 <div class="col-lg-8 mx-auto text-center">
-                    <h2 class="h1 fw-bold mb-3 text-white">Ready to Start Your Next Project?</h2>
-                    <p class="lead mb-4 text-white">
-                        Let's create something amazing together. Contact us to discuss your project requirements.
+                    <h2 class="fw-bold mb-3 text-white">Ready to Start Your Next Project?</h2>
+                    <p class="lead mb-4 text-white-50">
+                        Let's discuss your requirements and plan a practical launch roadmap.
                     </p>
                     <a href="index.html#contact" class="btn btn-primary btn-lg btn-custom">Get In Touch</a>
                 </div>
@@ -307,61 +368,62 @@
     <footer class="footer py-5">
         <div class="container">
             <div class="row g-4 mb-4">
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Navigation</h6>
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="text-white mb-3">Willson Technology</h6>
+                    <p class="small mb-3" style="color: rgba(203, 213, 225, 0.78);">
+                        Software engineering, cloud architecture, AI automation, and practical coding education based in Asuoyeboa, Kumasi, Ghana.
+                    </p>
+                    <p class="small mb-0" style="color: rgba(203, 213, 225, 0.78);">
+                        <i class="bi bi-telephone me-2 text-info"></i>+233 59 491 1261<br>
+                        <i class="bi bi-envelope me-2 text-info"></i>willsontechnology@gmail.com
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="text-white mb-3">Company</h6>
                     <ul class="list-unstyled">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
                         <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#events">JHS Course</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Services</h6>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white mb-3">Services &amp; Support</h6>
                     <ul class="list-unstyled">
-                        <li><a href="services.html">Web Development</a></li>
-                        <li><a href="services.html">Mobile Apps</a></li>
-                        <li><a href="services.html">Cloud Solutions</a></li>
-                        <li><a href="services.html">AI & Automation</a></li>
+                        <li><a href="services.html#web-development">Web Development</a></li>
+                        <li><a href="services.html#mobile-apps">Mobile Apps</a></li>
+                        <li><a href="services.html#cloud-solutions">Cloud &amp; DevOps</a></li>
+                        <li><a href="faq.html">FAQ &amp; Client Support</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Resources</h6>
-                    <ul class="list-unstyled">
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Support</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Follow Us</h6>
-                    <div class="social-links-footer">
-                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
-                        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white mb-3">Connect</h6>
+                    <div class="social-links-footer mb-3">
+                        <a href="https://linkedin.com/in/william-afoakwa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/Tech-willson20" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://wa.me/233594911261" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        <a href="mailto:willsontechnology@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
                     </div>
+                    <a href="index.html#contact" class="btn btn-outline-light btn-sm">Start a Project</a>
                 </div>
             </div>
-
             <hr class="footer-divider">
-
             <div class="row align-items-center">
                 <div class="col-md-6 text-center text-md-start">
-                    <p class="mb-0">&copy; 2026 Willson Technology. All rights reserved.</p>
+                    <p class="mb-0 small" style="color: rgba(203, 213, 225, 0.72);">&copy; 2026 Willson Technology. All rights reserved.</p>
                 </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <ul class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3">
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms of Service</a></li>
-                        <li><a href="#">Cookie Policy</a></li>
+                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                    <ul class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3 mb-0">
+                        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                        <li><a href="legal.html#terms">Terms of Service</a></li>
+                        <li><a href="legal.html#cookies">Cookie Policy</a></li>
                     </ul>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>

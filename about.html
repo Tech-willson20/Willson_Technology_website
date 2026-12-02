@@ -3,20 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="About Willson Technology - Learn our mission, vision, and values.">
+    <meta name="description" content="About Willson Technology - Learn our story, mission, engineering standards, and impact in Kumasi, Ghana and beyond.">
     <meta name="author" content="Willson Technology">
-    <title>About Us - Willson Technology</title>
-    
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
-    
-    <!-- Custom CSS -->
+    <title>About Us | Willson Technology</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link rel="stylesheet" href="styles.css">
-    
-    <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/Modern_Creative_Technology_Logo-removebg-preview.png">
 </head>
 <body>
@@ -24,33 +17,24 @@
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="index.html">
-                <div class="brand-logo me-2">
-                    <img src="assets/Modern_Creative_Technology_Logo-removebg-preview.png" alt="Willson Technology Logo" class="logo-img" style="height: 60px; width: auto;">
+                <div class="brand-logo">
+                    <img src="assets/Modern_Creative_Technology_Logo-removebg-preview.png" alt="Willson Technology Logo" class="logo-img">
                 </div>
-                <span class="fw-bold">Willson Technology</span>
+                <span class="brand-text-accent">Willson Technology</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="about.html">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="portfolio.html">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="team.html">Team</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#contact">Contact</a>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-primary nav-cta-btn" href="index.html#contact">Start a Project</a>
                     </li>
                 </ul>
             </div>
@@ -58,15 +42,16 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="services-hero py-5" style="margin-top: 80px;">
+    <section class="services-hero">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-8">
+                    <span class="section-eyebrow section-eyebrow-dark">Our Company</span>
                     <h1 class="display-4 fw-bold mb-3 text-white">
                         About <span class="text-gradient">Willson Technology</span>
                     </h1>
-                    <p class="lead text-white mb-0">
-                        Transforming businesses through innovative software solutions since 2020.
+                    <p class="lead text-white-50 mb-0">
+                        Building dependable software systems and nurturing practical tech talent from Asuoyeboa, Kumasi since 2020.
                     </p>
                 </div>
             </div>
@@ -74,24 +59,29 @@
     </section>
 
     <!-- Story Section -->
-    <section class="services-detail py-5">
+    <section class="services-detail">
         <div class="container">
-            <div class="row align-items-center mb-5 service-item">
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <div class="service-image">
-                        <img src="assets/Modern Creative Technology Logo.jpg" alt="Willson Technology Logo" class="about-section-image" style="max-width: 100%; height: 120%;">
+            <div class="row align-items-center g-5 mb-5">
+                <div class="col-lg-5">
+                    <div class="about-image-frame">
+                        <img src="assets/Modern Creative Technology Logo.jpg" alt="Willson Technology Brand Emblem" class="about-placeholder-image">
+                        <div class="about-caption-bar">
+                            <span><i class="bi bi-building text-info me-2"></i>Kumasi &amp; Remote Operations</span>
+                            <span class="text-info fw-semibold">Since 2020</span>
+                        </div>
                     </div>
                 </div>
-                <div class="col-lg-6">
-                    <h2 class="section-title mb-3">Our Story</h2>
-                    <p class="lead mb-3">
-                        Founded in 2020, Willson Technology started with a simple vision: to help businesses harness the power of technology.
+                <div class="col-lg-7">
+                    <span class="section-eyebrow">Our Story</span>
+                    <h2 class="section-title section-title-left mb-4">Engineering Rooted in Real Business Needs</h2>
+                    <p class="lead text-dark mb-3">
+                        Founded in 2020 by William A. Afoakwa, Willson Technology began with a clear goal: give local and regional businesses access to the same engineering discipline, security, and polish found at global software teams.
                     </p>
                     <p class="mb-3">
-                        What began as a small team of passionate developers has grown into a dynamic company with over 10+ successful projects delivered worldwide. Our journey has been marked by continuous innovation, unwavering commitment to quality, and genuine partnerships with our clients.
+                        Over the past five years, we have partnered with retail collectives, outpatient clinics, schools, logistics operators, and startups across Ghana and abroad—delivering more than 10 production systems and supporting 20+ client organizations.
                     </p>
-                    <p>
-                        Today, we're proud to serve clients across industries, from startups to Fortune  companies, helping them navigate their digital transformation journey.
+                    <p class="mb-0">
+                        Alongside client engineering, we run hands-on coding cohorts such as our <strong>JHS Leaver Special Course</strong>, helping young students build confidence in Scratch, Web Development, and Python before entering Senior High School.
                     </p>
                 </div>
             </div>
@@ -99,91 +89,125 @@
             <hr class="my-5">
 
             <!-- Mission, Vision, Values -->
-            <h2 class="section-title mb-5 text-center">Our Core Values</h2>
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">What Drives Us</span>
+                <h2 class="section-title mb-3">Mission, Vision &amp; Values</h2>
+            </div>
 
             <div class="row g-4 mb-5">
                 <div class="col-md-6 col-lg-4">
-                    <div class="team-card">
-                        <div class="benefit-icon" style="margin-bottom: 1.5rem;">
-                            <i class="bi bi-rocket-takeoff"></i>
-                        </div>
+                    <div class="value-card">
+                        <div class="benefit-icon"><i class="bi bi-rocket-takeoff"></i></div>
                         <h5>Our Mission</h5>
-                        <p>To empower businesses with innovative, scalable, and secure software solutions that drive measurable results and create real value.</p>
+                        <p class="small mb-0">To empower organizations with scalable, secure, and user-friendly software that solves real operational bottlenecks and grows revenue.</p>
                     </div>
                 </div>
 
                 <div class="col-md-6 col-lg-4">
-                    <div class="team-card">
-                        <div class="benefit-icon" style="margin-bottom: 1.5rem;">
-                            <i class="bi bi-star"></i>
-                        </div>
+                    <div class="value-card">
+                        <div class="benefit-icon"><i class="bi bi-compass"></i></div>
                         <h5>Our Vision</h5>
-                        <p>To be the leading software partner for businesses transforming through technology, recognized for excellence and innovation.</p>
+                        <p class="small mb-0">To be a benchmark West African software engineering partner—trusted by businesses and celebrated for raising practical tech talent.</p>
                     </div>
                 </div>
 
                 <div class="col-md-6 col-lg-4">
-                    <div class="team-card">
-                        <div class="benefit-icon" style="margin-bottom: 1.5rem;">
-                            <i class="bi bi-heart"></i>
-                        </div>
+                    <div class="value-card">
+                        <div class="benefit-icon"><i class="bi bi-shield-check"></i></div>
                         <h5>Our Values</h5>
-                        <p>Innovation, Integrity, Excellence, Collaboration, and Customer Focus drive everything we do.</p>
+                        <p class="small mb-0">Ownership, transparent communication, clean engineering, security by default, and continuous learning in everything we ship.</p>
                     </div>
                 </div>
             </div>
 
             <hr class="my-5">
 
-            <!-- Why Choose Us -->
-            <h2 class="section-title mb-5 text-center">Why Partner With Us</h2>
+            <!-- Milestones -->
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">Growth Timeline</span>
+                <h2 class="section-title mb-3">Key Milestones</h2>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3">
+                    <div class="process-card">
+                        <span class="process-step-num">2020</span>
+                        <h5>Founded in Kumasi</h5>
+                        <p class="small mb-0">Launched Willson Technology in Asuoyeboa, focusing on custom business websites and SME digitization.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="process-card">
+                        <span class="process-step-num">2022</span>
+                        <h5>Full-Stack &amp; Mobile</h5>
+                        <p class="small mb-0">Expanded into React Native mobile apps, Mobile Money API integrations, and multi-branch web portals.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="process-card">
+                        <span class="process-step-num">2024</span>
+                        <h5>Cloud &amp; AI Practice</h5>
+                        <p class="small mb-0">Introduced AWS/GCP infrastructure automation, OCR document search, and WhatsApp AI customer support bots.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="process-card">
+                        <span class="process-step-num">2025 &ndash; 2026</span>
+                        <h5>Tech Academy &amp; Regional Reach</h5>
+                        <p class="small mb-0">Scaled community ambassadors across Kumasi, Accra, and Sunyani while running JHS Leaver coding cohorts.</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-5">
+
+            <!-- Why Partner With Us -->
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">Our Advantage</span>
+                <h2 class="section-title mb-3">Why Organizations Partner With Us</h2>
+            </div>
 
             <div class="row g-4">
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4">
                     <div class="feature-card">
                         <i class="bi bi-award"></i>
-                        <h5 class="mt-3">Proven Track Record</h5>
-                        <p>10+ successful projects with 20+ satisfied clients across diverse industries.</p>
+                        <h5 class="mt-3">Proven Delivery</h5>
+                        <p class="small mb-0">10+ production launches with 20+ satisfied organizations across retail, healthcare, logistics, and education.</p>
                     </div>
                 </div>
-
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4">
                     <div class="feature-card">
-                        <i class="bi bi-people"></i>
-                        <h5 class="mt-3">Expert Team</h5>
-                        <p>Talented professionals with 5+ years of experience in their respective fields.</p>
+                        <i class="bi bi-credit-card"></i>
+                        <h5 class="mt-3">Local Payment Expertise</h5>
+                        <p class="small mb-0">Seamless integration with MTN MoMo, Telecel Cash, Paystack, and international card gateways.</p>
                     </div>
                 </div>
-
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4">
                     <div class="feature-card">
                         <i class="bi bi-lightning-charge"></i>
-                        <h5 class="mt-3">Agile Approach</h5>
-                        <p>Flexible methodologies that adapt to your needs and deliver results faster.</p>
+                        <h5 class="mt-3">Bi-Weekly Sprint Demos</h5>
+                        <p class="small mb-0">No black-box development—you test staging builds every two weeks and steer priorities directly.</p>
                     </div>
                 </div>
-
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4">
                     <div class="feature-card">
-                        <i class="bi bi-shield-check"></i>
-                        <h5 class="mt-3">Security & Quality</h5>
-                        <p>Enterprise-grade security and rigorous quality assurance on every project.</p>
+                        <i class="bi bi-shield-lock"></i>
+                        <h5 class="mt-3">Security &amp; Reliability</h5>
+                        <p class="small mb-0">Encrypted authentication, role-based access control, automated backups, and thorough QA before go-live.</p>
                     </div>
                 </div>
-
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4">
                     <div class="feature-card">
-                        <i class="bi bi-graph-up"></i>
-                        <h5 class="mt-3">Business Impact</h5>
-                        <p>Solutions that generate GH₵50,000+ in client revenue and drive real business growth.</p>
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <h5 class="mt-3">Measurable ROI</h5>
+                        <p class="small mb-0">Systems designed to cut manual admin hours, prevent stock leakage, and increase online conversions.</p>
                     </div>
                 </div>
-
-                <div class="col-md-6">
+                <div class="col-md-6 col-lg-4">
                     <div class="feature-card">
                         <i class="bi bi-headset"></i>
-                        <h5 class="mt-3">Ongoing Support</h5>
-                        <p>Dedicated support and maintenance to ensure your solutions run smoothly.</p>
+                        <h5 class="mt-3">Dedicated Local Support</h5>
+                        <p class="small mb-0">Reach our Kumasi engineers by phone, WhatsApp, or email whenever your team needs training or updates.</p>
                     </div>
                 </div>
             </div>
@@ -191,42 +215,39 @@
     </section>
 
     <!-- Stats Section -->
-    <section class="why-choose-us py-5" style="background: var(--bg-light);">
+    <section class="py-5" style="background: var(--bg-light);">
         <div class="container">
             <div class="text-center mb-5">
                 <h2 class="section-title mb-3">By The Numbers</h2>
-                <p class="lead text-muted max-width-600">
-                    Our commitment to excellence reflected in our achievements.
-                </p>
+                <p class="lead max-width-600">Consistent delivery across five years of operations.</p>
             </div>
-
             <div class="row g-4 text-center">
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
                         <h3 class="h2 fw-bold text-gradient mb-2">5+</h3>
                         <h5>Years in Business</h5>
-                        <p>Continuously delivering excellence since 2020</p>
+                        <p class="small mb-0">Continuously delivering software since 2020</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
                         <h3 class="h2 fw-bold text-gradient mb-2">10+</h3>
-                        <h5>Projects Completed</h5>
-                        <p>Diverse solutions across industries</p>
+                        <h5>Production Launches</h5>
+                        <p class="small mb-0">Web, mobile, cloud, and AI platforms shipped</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
                         <h3 class="h2 fw-bold text-gradient mb-2">20+</h3>
                         <h5>Happy Clients</h5>
-                        <p>Trusted by businesses worldwide</p>
+                        <p class="small mb-0">Trusted by SMEs and institutions</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">
                     <div class="benefit-card">
                         <h3 class="h2 fw-bold text-gradient mb-2">2</h3>
                         <h5>Countries Served</h5>
-                        <p>Global presence with local expertise</p>
+                        <p class="small mb-0">Local roots in Ghana with international delivery</p>
                     </div>
                 </div>
             </div>
@@ -234,13 +255,13 @@
     </section>
 
     <!-- CTA Section -->
-    <section class="cta-section py-5">
+    <section class="cta-section">
         <div class="container">
             <div class="row">
                 <div class="col-lg-8 mx-auto text-center">
-                    <h2 class="h1 fw-bold mb-3 text-white">Ready to Work With Us?</h2>
-                    <p class="lead mb-4 text-white">
-                        Let's discuss how we can help transform your business through innovative technology.
+                    <h2 class="fw-bold mb-3 text-white">Ready to Work With Us?</h2>
+                    <p class="lead mb-4 text-white-50">
+                        Tell us what you are building and get a clear architecture plan and timeline.
                     </p>
                     <a href="index.html#contact" class="btn btn-primary btn-lg btn-custom">Get Started Today</a>
                 </div>
@@ -252,61 +273,62 @@
     <footer class="footer py-5">
         <div class="container">
             <div class="row g-4 mb-4">
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Navigation</h6>
-                    <ul class="list-unstyled">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                    </ul>
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="text-white mb-3">Willson Technology</h6>
+                    <p class="small mb-3" style="color: rgba(203, 213, 225, 0.78);">
+                        Software engineering, cloud architecture, AI automation, and practical coding education based in Asuoyeboa, Kumasi, Ghana.
+                    </p>
+                    <p class="small mb-0" style="color: rgba(203, 213, 225, 0.78);">
+                        <i class="bi bi-telephone me-2 text-info"></i>+233 59 491 1261<br>
+                        <i class="bi bi-envelope me-2 text-info"></i>willsontechnology@gmail.com
+                    </p>
                 </div>
-                <div class="col-md-3">
+                <div class="col-lg-2 col-md-6">
                     <h6 class="text-white mb-3">Company</h6>
                     <ul class="list-unstyled">
                         <li><a href="about.html">About Us</a></li>
                         <li><a href="team.html">Our Team</a></li>
-                        <li><a href="portfolio.html">Our Work</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#events">JHS Course</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Resources</h6>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white mb-3">Services &amp; Support</h6>
                     <ul class="list-unstyled">
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Support</a></li>
+                        <li><a href="services.html#web-development">Web Development</a></li>
+                        <li><a href="services.html#mobile-apps">Mobile Apps</a></li>
+                        <li><a href="services.html#cloud-solutions">Cloud &amp; DevOps</a></li>
+                        <li><a href="faq.html">FAQ &amp; Client Support</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3">
-                    <h6 class="text-white mb-3">Follow Us</h6>
-                    <div class="social-links-footer">
-                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
-                        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white mb-3">Connect</h6>
+                    <div class="social-links-footer mb-3">
+                        <a href="https://linkedin.com/in/william-afoakwa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/Tech-willson20" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://wa.me/233594911261" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        <a href="mailto:willsontechnology@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
                     </div>
+                    <a href="index.html#contact" class="btn btn-outline-light btn-sm">Start a Project</a>
                 </div>
             </div>
-
             <hr class="footer-divider">
-
             <div class="row align-items-center">
                 <div class="col-md-6 text-center text-md-start">
-                    <p class="mb-0">&copy; 2026 Willson Technology. All rights reserved.</p>
+                    <p class="mb-0 small" style="color: rgba(203, 213, 225, 0.72);">&copy; 2026 Willson Technology. All rights reserved.</p>
                 </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <ul class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3">
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms of Service</a></li>
-                        <li><a href="#">Cookie Policy</a></li>
+                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                    <ul class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3 mb-0">
+                        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                        <li><a href="legal.html#terms">Terms of Service</a></li>
+                        <li><a href="legal.html#cookies">Cookie Policy</a></li>
                     </ul>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>
